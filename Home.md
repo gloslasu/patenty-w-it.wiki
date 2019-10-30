@@ -29,7 +29,7 @@ Poza patentami mamy też wzory użytkowe, które za bardzo nie mają zastosowań
 
 Znaki towarowe chroniące nazwy firm lub programów, produktów, które te firmy robią. 
 
-**Jaka jest idea stojąca za patentem? **
+**Jaka jest idea stojąca za patentem** ?
 Patenty wprowadzono w 18 wieku w celu promowania innowacyjności. To była taka umowa pomiędzy państwem a obywatelem gdzie państwo zachęcało obywateli, którzy byli w stanie coś wymyśleć do tego żeby wymyślali :) Na zachętę było to, że jak ktoś wymyśli coś ciekawego to w zamian za to dostanie na to patent, czyli dwudziestoletni monopol na stosowanie tego, co wymyślił. Ale w zamian za to, że dostanie ten 20 letni monopol musiałby swoje rozwiązanie opisać w zgłoszeniu patentowym gdzie wynalazek musiał być opisany w sposób na tyle jasny i szczegółowy żeby każdy specjalista z danej dziedziny techniki był w stanie to rozwiązanie odtworzyć. Idea była taka, że jak się skończy ten 20 letni monopol to każdy będzie mógł sobie ten dokument przeczytać i na podstawie rysunków i opisów będzie w stanie taką maszynę skonstruować i ta maszyna przejdzie na własność publiczną i w ten sposób przyczyni się do rozwoju wiedzy i techniki. 
 Na początku jak tych patentów było niewiele i gdy chcieliśmy skonstruować powiedzmy jakąś maszynę do szycia to mogliśmy przejrzeć powiedzmy 15 patentów na maszynę do szycia żeby się upewnić czy nie naruszymy czyjegoś patentu. Teraz gdybyśmy chcieli zrobić nowy system operacyjny i gdybyśmy zobaczyli ile jest patentów na podobne systemy to pewni by ich było kilka tysięcy, więc nie ma takiej możliwości żeby to wszystko przejrzeć, przeczytać żeby zobaczyć, co jest chronione, żeby zrobić taki system, który żadnego patentu nie naruszy.
 
