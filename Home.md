@@ -17,7 +17,7 @@ Historia zaczyna się w styczniu 2007 roku na konferencji w bostonie gdzie preze
 Patenty są częścią własności intelektualnej. 
 Własność intelektualna dzieli się na kategorie i  jest to: własność handlowa, prawa autorskie i własność przemysłowa, czyli te prawa, które możemy rejestrować w urzędzie (najbardziej znane są to patenty i znaki towarowe, ale są w tym również wzory przemysłowe, wzory użytkowe).
 
-**Prawa własności przemysłowej **są to prawa wyłącznego korzystania z niematerialnego przedmiotu prawa, są one ograniczone czasowo np. patenty po 20 latach tracą ważność, są ograniczone terytorialnie obowiązują tylko na terytorium tego kraju, który udzielił patentu czy jakiegoś innego prawa. 
+**Prawa własności przemysłowej** są to prawa wyłącznego korzystania z niematerialnego przedmiotu prawa, są one ograniczone czasowo np. patenty po 20 latach tracą ważność, są ograniczone terytorialnie obowiązują tylko na terytorium tego kraju, który udzielił patentu czy jakiegoś innego prawa. 
 
 **Własność handlowa,** czyli wszelkiego rodzaju tajemnice przedsiębiorstw, czyli nieujawnione do informacji publicznej informacje techniczne, organizacyjne, czyli to, co świadczy o tym, że nasza firma lepiej działa. Własność handlowa nie wymaga rejestracji i nie jest ograniczona do żadnego terytorium. Dobrym przykładem jest Coca-cola. Gdyby Coca-cola opatentowała przepis to patent by wygasł po 20 latach i każdy by mógł sobie Coca-cole produkować. 
 
